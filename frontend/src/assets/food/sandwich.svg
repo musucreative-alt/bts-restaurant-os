@@ -1,0 +1,18 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sandwichGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5D76E;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D4A373;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Top bread -->
+  <path d="M 60 90 Q 80 75 100 70 Q 120 75 140 90 L 140 110 Q 135 120 100 120 Q 65 120 60 110 Z" fill="url(#sandwichGrad)" />
+  <!-- Bottom bread -->
+  <path d="M 60 130 Q 65 140 100 140 Q 135 140 140 130 L 140 150 Q 135 155 100 155 Q 65 155 60 150 Z" fill="url(#sandwichGrad)" />
+  <!-- Lettuce -->
+  <path d="M 65 115 Q 75 125 90 120 Q 110 115 125 120 L 135 115 Z" fill="#4CAF50" />
+  <!-- Tomato -->
+  <ellipse cx="100" cy="120" rx="20" ry="10" fill="#E53935" />
+  <!-- Cheese -->
+  <path d="M 70 105 Q 85 100 100 100 Q 115 100 130 105 L 130 115 Q 125 112 100 112 Q 75 112 70 105 Z" fill="#FFE082" />
+</svg>

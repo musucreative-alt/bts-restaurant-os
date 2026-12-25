@@ -1,0 +1,17 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="juiceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF8A65;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#EF5350;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Glass -->
+  <path d="M 70 140 Q 60 160 100 160 Q 140 160 130 140 L 130 70 Q 125 60 120 55 Q 115 50 90 50 Q 85 55 80 60 L 80 140 Q 75 145 70 140 Z" fill="none" stroke="#B0BEC5" stroke-width="3" />
+  <!-- Juice -->
+  <path d="M 85 60 Q 85 65 115 65 Q 145 65 145 130 Q 145 135 140 140 L 85 140 Q 80 135 80 130 Z" fill="url(#juiceGrad)" />
+  <!-- Straw -->
+  <path d="M 115 55 L 115 130" stroke="#FFF" stroke-width="3" stroke-linecap="round" opacity="0.5" />
+  <!-- Orange slice -->
+  <circle cx="110" cy="135" rx="12" fill="#FFEB3B" />
+  <circle cx="110" cy="135" rx="8" fill="#FFA000" opacity="0.6" />
+</svg>

@@ -1,0 +1,25 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="crustGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#D4A373;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8D6E63;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cheeseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE082;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFB74D;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Crust -->
+  <circle cx="100" cy="100" rx="75" ry="75" fill="url(#crustGrad)" />
+  <!-- Inner cheese -->
+  <circle cx="100" cy="100" rx="60" ry="60" fill="url(#cheeseGrad)" />
+  <!-- Pepperoni -->
+  <circle cx="70" cy="75" rx="10" fill="#E53935" />
+  <circle cx="130" cy="85" rx="9" fill="#E53935" />
+  <circle cx="85" cy="125" rx="11" fill="#E53935" />
+  <circle cx="120" cy="110" rx="8" fill="#E53935" />
+  <circle cx="95" cy="85" rx="7" fill="#E53935" />
+  <!-- Basil -->
+  <circle cx="60" cy="120" rx="6" fill="#4CAF50" />
+  <circle cx="140" cy="140" rx="5" fill="#4CAF50" />
+</svg>
