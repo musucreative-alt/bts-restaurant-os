@@ -1,0 +1,26 @@
+{
+  "module": "H",
+  "files_created": [
+    "restaurant-os/backend/src/module-h/package.json",
+    "restaurant-os/backend/src/module-h/.env",
+    "restaurant-os/backend/src/module-h/server.js",
+    "restaurant-os/frontend/src/App.tsx",
+    "restaurant-os/frontend/src/api.ts",
+    "restaurant-os/frontend/src/context/AuthContext.tsx",
+    "restaurant-os/frontend/src/components/Navbar.tsx",
+    "restaurant-os/frontend/src/pages/Home.tsx",
+    "restaurant-os/frontend/src/pages/Menu.tsx",
+    "restaurant-os/frontend/src/pages/Cart.tsx",
+    "restaurant-os/frontend/src/pages/Checkout.tsx",
+    "restaurant-os/frontend/src/pages/Login.tsx",
+    "restaurant-os/frontend/src/pages/Register.tsx",
+    "restaurant-os/frontend/src/pages/OrderTracking.tsx",
+    "restaurant-os/frontend/src/pages/QrTable.tsx",
+    "restaurant-os/frontend/src/pages/StaffDashboard.tsx",
+    "restaurant-os/frontend/src/pages/DeliveryDashboard.tsx",
+    "restaurant-os/frontend/src/pages/Admin.tsx"
+  ],
+  "summary": "Implemented Module H (online ordering, QR ordering, payments) for BTS. Backend: self-contained Express + SQLite app at backend/src/module-h/ with customer auth (JWT), multi-branch scoping, public digital menu, QR table ordering, cart, checkout (delivery/pickup/dine-in/qr_table + delivery charges), order tracking, accept/reject, delivery partner assignment, delivery zones, Razorpay + Cashfree order creation, server-side webhook signature verification (invalid rejected 401, valid marks order paid), GST invoices with configurable numbering + PDF, WhatsApp provider hooks, role-based scoping (customer own orders, staff own branch, delivery partners only assigned, admin all). Payment modes: upi/qr/cash/card/bank_transfer/online. Verified live with curl: checkout, tracking, scoping 403, accept/assign/deliver, invoice (INV-0001) + PDF, payment create-order, webhook valid=200/invalid=401 for both gateways, end-to-end webhook payment flip, WhatsApp hooks. Frontend: React 19 + Tailwind v4 + react-router-dom v7 + lucide-react; npm run build (tsc + vite) passes.",
+  "self_check_passed": true,
+  "blockers": []
+}
