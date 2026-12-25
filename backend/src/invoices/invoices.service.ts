@@ -8,6 +8,7 @@ import { Invoice } from '../entities/invoice.entity';
 import { InvoiceSetting } from '../entities/invoiceSetting.entity';
 import { Order } from '../entities/order.entity';
 import { ConfigService } from '@nestjs/config';
+import { WhatsAppService } from '../whatsapp/whatsapp.service';
 
 @Injectable()
 export class InvoicesService {
@@ -19,6 +20,7 @@ export class InvoicesService {
     @InjectRepository(Order)
     private readonly orderRepo: Repository<Order>,
     private readonly config: ConfigService,
+    private readonly whatsApp: WhatsAppService,
   ) {}
 
   async getSettings() {
@@ -147,6 +149,18 @@ export class InvoicesService {
     order.invoiceNumber = number;
     order.invoiceGenerated = true;
     await this.orderRepo.save(order);
+
+    // Send WhatsApp invoice to customer
+    if (order.customerPhone) {
+      try {
+        await this.whatsApp.sendInvoice(order, order.customerPhone, filePath);
+        inv.whatsappSent = true;
+        inv.whatsappSentAt = new Date();
+        await this.invoiceRepo.save(inv);
+      } catch (err: any) {
+        console.error('[WhatsApp] Failed to send invoice:', err.message);
+      }
+    }
 
     return { invoice: inv, pdfPath: filePath };
   }

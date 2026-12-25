@@ -32,6 +32,12 @@ export class Invoice {
   @Column({ nullable: true })
   pdfPath: string;
 
+  @Column({ default: false })
+  whatsappSent: boolean;
+
+  @Column({ nullable: true })
+  whatsappSentAt: Date | null;
+
   @CreateDateColumn()
   createdAt: Date;
 }

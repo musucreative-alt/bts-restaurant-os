@@ -16,6 +16,7 @@ import { Admin } from './pages/Admin';
 import WineList from './pages/WineList';
 import VipGuests from './pages/VipGuests';
 import TurnoverReport from './pages/TurnoverReport';
+import Feedback from './pages/Feedback';
 
 function RequireAuth({ children, roles }: { children: ReactNode; roles?: string[] }) {
   const { user, token, loading } = useAuth();
@@ -52,6 +53,7 @@ export function AppInner() {
           <Route path="/wine" element={<RequireAuth roles={['admin','owner','manager','waiter','somelier']}><WineList /></RequireAuth>} />
           <Route path="/vip" element={<RequireAuth roles={['admin','owner','manager','waiter']}><VipGuests /></RequireAuth>} />
           <Route path="/turnover" element={<RequireAuth roles={['admin','owner','manager','accountant']}><TurnoverReport /></RequireAuth>} />
+          <Route path="/feedback" element={<Feedback />} />
         </Routes>
       </main>
     </>

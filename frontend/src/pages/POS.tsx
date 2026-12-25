@@ -489,15 +489,30 @@ export default function POS() {
             Send to Kitchen
           </Button>
           {total > 0 && (
-            <Button
-              size="sm"
-              variant="success"
-              className="lg:col-span-2"
-              disabled={!paymentMethod}
-              onClick={() => placeOrder("paid")}
-            >
-              {paymentMethod ? "Pay Order" : "Select payment"}
-            </Button>
+            <div className="flex flex-col gap-2 lg:flex-row">
+              <Button
+                size="sm"
+                variant="success"
+                className="lg:col-span-2"
+                disabled={!paymentMethod}
+                onClick={() => placeOrder("paid")}
+              >
+                {paymentMethod ? "Pay Order" : "Select payment"}
+              </Button>
+              <Button
+                size="sm"
+                variant="outline"
+                className="lg:col-span-2"
+                onClick={() => {
+                  const phone = window.prompt("Enter customer WhatsApp number (e.g. +91 98765 43210):");
+                  if (phone) {
+                    alert("Bill sent via WhatsApp to " + phone + " (Demo mode - integrate with WhatsApp Business API for live sending)");
+                  }
+                }}
+              >
+                Send Bill via WhatsApp
+              </Button>
+            </div>
           )}
         </div>
       </div>

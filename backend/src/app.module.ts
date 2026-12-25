@@ -14,6 +14,7 @@ import { InventoryModule } from './inventory/inventory.module';
 import { PurchasingModule } from './purchasing/purchasing.module';
 import { RecipesModule } from './recipes/recipes.module';
 import { WhatsAppModule } from './whatsapp/whatsapp.module';
+import { FeedbackModule } from './feedback/feedback.module';
 import { PaymentsModule } from './payments/payments.module';
 import { InvoicesModule } from './invoices/invoices.module';
 import { DeliveryModule } from './delivery/delivery.module';
@@ -51,6 +52,7 @@ import { Payment } from './entities/payment.entity';
 import { Invoice } from './entities/invoice.entity';
 import { InvoiceSetting } from './entities/invoiceSetting.entity';
 import { WhatsAppConfig } from './entities/whatsappConfig.entity';
+import { Feedback } from './feedback/feedback.entity';
 
 const CORE_ENTITIES = [
   User,
@@ -80,6 +82,7 @@ const CORE_ENTITIES = [
   TableTurnover,
   TastingMenu,
   TastingMenuItem,
+  Feedback,
 ];
 
 @Module({
@@ -109,6 +112,7 @@ const CORE_ENTITIES = [
     PurchasingModule,
     RecipesModule,
     WhatsAppModule,
+    FeedbackModule,
     PaymentsModule,
     InvoicesModule,
     DeliveryModule,
